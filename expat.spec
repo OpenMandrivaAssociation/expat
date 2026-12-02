@@ -17,10 +17,10 @@
 Summary:	XML parser written in C
 Name:		expat
 Version:	2.11.0
-Release:	1
+Release:	2
 License:	MPL or GPLv2
 Group:		System/Libraries
-Url:		https://www.libexpat.org
+Url:		https://libexpat.github.io/
 Source0:	http://prdownloads.sourceforge.net/expat/%{name}-%{version}.tar.xz
 Source1:	%{name}.rpmlintrc
 BuildRequires:	cmake
